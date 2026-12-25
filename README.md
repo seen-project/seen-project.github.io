@@ -1,6 +1,6 @@
 # seen-project.github.io
 
-Project page for SEEN (Student Experiences through Exploration and Navigation), served at
+Project page for SEEN (<ins>S</ins>tudent <ins>E</ins>xperiences through <ins>E</ins>xploration and <ins>N</ins>avigation), served at
 https://seen-project.github.io
 
 - `index.html` is the whole page (styles and script are inline).
